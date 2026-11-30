@@ -25,3 +25,4 @@ The language follows the visitor's browser and can be forced with `?lang=fr` or 
 
 * [CSR pre-assessment](https://github.com/constanceweber6-alt/rse-prediagnostic)
 * [Change Barometer](https://github.com/constanceweber6-alt/change-barometer)
+* [Zones grises](https://github.com/constanceweber6-alt/histoire-du-monde), personal history website
