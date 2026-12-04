@@ -142,6 +142,8 @@ html[lang="ja"] .org { font-family: var(--jp); font-size: clamp(19px, 2vw, 24px)
 .schools b { font: 700 22px/1.2 var(--display); }
 html[lang="ja"] .schools b { font-family: var(--jp); font-size: 19px; }
 .schools span { color: var(--ink-2); }
+.schools .school-link { justify-self: start; margin-top: 4px; font-size: 15px; color: var(--ink-2); text-underline-offset: 3px; }
+.schools .school-link:hover { color: var(--red); }
 .side { position: relative; padding-top: 10px; }
 .side h3 { font: 700 15px/1 var(--body); color: var(--ink-2); margin: 26px 0 10px; }
 .side h3:first-of-type { margin-top: 0; }
